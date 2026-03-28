@@ -12,7 +12,7 @@ const MainLayout = ({ children }) => {
       </div>
 
       <Footer />
-    </>
+    </> 
   );
 };
 
